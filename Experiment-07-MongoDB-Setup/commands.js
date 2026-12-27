@@ -1,6 +1,6 @@
 
 // Select database
-use studentDB
+//use studentDB
 
 // Create students collection
 db.createCollection("students")
@@ -17,4 +17,4 @@ db.students.insertOne({
 db.students.find()
 
 // Display collections
-show collections
+//show collections
